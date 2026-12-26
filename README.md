@@ -1,1 +1,1 @@
-# Space Wars, the browser version
+# Galactic Overrun, the browser version
