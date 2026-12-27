@@ -2,7 +2,7 @@
 <html lang="en">
 	<head>
 		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<title>Galactic Overrun</title>
 		<style>
 html, body, #canvas {
@@ -95,7 +95,7 @@ body {
 
 	</head>
 	<body>
-		<canvas id="canvas">
+		<canvas id="canvas" role="application" aria-label="Galactic Overrun, a 3D game for keyboard and mouse. The picture cannot be read by a screen reader.">
 			Your browser does not support the canvas tag.
 		</canvas>
 
@@ -105,11 +105,11 @@ body {
 
 		<div id="status">
 			<img id="status-splash" class="show-image--false fullsize--true use-filter--true" src="play.png" alt="">
-			<progress id="status-progress"></progress>
+			<progress id="status-progress" aria-label="Loading"></progress>
 			<div id="status-notice"></div>
 		</div>
 
-		<script>window.GAME={name:"Galactic Overrun",pic:"yard.jpg",key:"game Galactic Overrun adec33a05e",size:33812732,parts:["part-adec33a05e-00","part-adec33a05e-01","part-adec33a05e-02","part-adec33a05e-03","part-adec33a05e-04","part-adec33a05e-05"],esc:false,sh:"shaders-fbb21a9560.json"}</script><script src="shell.js?b110ad8a"></script>
+		<script>window.GAME={name:"Galactic Overrun",pic:"yard.jpg",key:"game Galactic Overrun adec33a05e",size:33812732,parts:["part-adec33a05e-00","part-adec33a05e-01","part-adec33a05e-02","part-adec33a05e-03","part-adec33a05e-04","part-adec33a05e-05"],esc:false,sh:"shaders-fbb21a9560.json"}</script><script src="shell.js?358af22d"></script>
 		<script src="play.js?9008b750"></script>
 		<script>
 const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"play","experimentalVK":false,"fileSizes":{"play.pck":33812732,"play.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
